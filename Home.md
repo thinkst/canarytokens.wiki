@@ -8,4 +8,9 @@ Canarytokens is our take on tokens which are used to alert you when someone is l
 
 Please check out our Canarytokens docker images for easy installation of your own Canarytokens server. It's useful and a ton of fun. 
 
-## Walkthrough
+## FAQ
+
+### Why aren't my MS Doc (Excel or Word) triggering once downloaded?
+It is common for Windows to put a network block on downloaded files. In order for this document to trigger you will need to unblock the document. You can do this by right clicking on the document, selecting "Properties" and unchecking the "Unblock" checkbox at the bottom of the "Properties".
+
+
