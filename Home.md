@@ -10,6 +10,9 @@ Please check out our Canarytokens docker images for easy installation of your ow
 
 ## FAQ
 
+### How can I create my own AWS ID URL for a private Canarytokens Server?
+Unfortunately, we haven't yet released our code for generating AWS ID Canarytokens, but the original work and consequent open source works are available. I've linked to them in [this issue](https://github.com/thinkst/canarytokens/issues/76).
+
 ### Why aren't my MS Doc (Excel or Word) triggering once downloaded?
 It is common for Windows to put a network block on downloaded files. In order for this document to trigger you will need to unblock the document. You can do this by right clicking on the document, selecting "Properties" and unchecking the "Unblock" checkbox at the bottom of the "Properties".
 
