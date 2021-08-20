@@ -24,3 +24,7 @@ There really isn't a very nice way to do this, but i'll provide the steps that w
 
 If you would like to inspect the underlying data of a particular Canarytoken (`canarydrop:xxxxxxxx`), you can run `hgetall canarydrop:xxxxxxxx`. This will show you the Canarytoken type, the email/webhook its linked to, and a bunch more data.
 
+### How can I run the Canarytokens Server without using docker?
+We highly recommend the [Canarytokens Docker](https://github.com/thinkst/canarytokens-docker) approach. There has been a bunch of thought put into it and it works well (and easily!). 
+
+If you are really set on running a Canarytokens Server without docker, we have outlined an approach in this [issue](https://github.com/thinkst/canarytokens/issues/49). Again, we do not recommend this!
