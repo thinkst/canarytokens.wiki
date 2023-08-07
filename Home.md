@@ -31,6 +31,9 @@ If you are really set on running a Canarytokens Server without docker, we have o
 
 
 ## Adding a new token
+
+Our test workflow checks that pre-commit is happy, so be sure to [install](https://pre-commit.com/#install) it and run `pre-commit install` in the repo before committing for the first time.
+
 When adding a new token here are a set of steps / checkboxes that are useful to follow.
 1. Add a file `canarytokens/{new_token}.py`. Use this file to define all `new_token` specific logic.
 2. Create tests in `tests/units/test_new_token.py`. Check that a significant amount of this token specific code is covered by test.
